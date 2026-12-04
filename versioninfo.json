@@ -1,0 +1,11 @@
+{
+  "FixedFileInfo": {
+    "FileVersion": { "Major": 1, "Minor": 0, "Patch": 0, "Build": 23 },
+    "ProductVersion": { "Major": 1, "Minor": 0, "Patch": 0, "Build": 23 }
+  },
+  "StringFileInfo": {
+    "ProductName": "OnecCleaner",
+    "FileDescription": "Утилита очистки кэша 1С",
+    "LegalCopyright": "© ООО Интерфейс 2026"
+  }
+}
