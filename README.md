@@ -2,11 +2,8 @@
 
 Нативная десктопная утилита для Windows, написанная на Go с графическим интерфейсом на базе [Gio UI](https://gioui.org/), для быстрого просмотра состояния и очистки кэша информационных баз **1С:Предприятие**.
 
-<<<<<<< Updated upstream
-=======
 ![Интерфейс OnecCleaner](docs/screenshot.png)
 
->>>>>>> Stashed changes
 ## Возможности
 
 * **Автоматическое чтение списка баз:** парсинг `ibases.v8i` с определением типа подключения — файловая (локальная и сетевая `\\`), серверная (`Srvr`) или веб-сервер (`ws`).
@@ -37,11 +34,7 @@
 * **Go:** 1.21 или выше
 * **goversioninfo** (для вшивания иконки и метаданных в `.exe`):
   ```bash
-<<<<<<< Updated upstream
-  go install [github.com/josephspurrier/goversioninfo/cmd/goversioninfo@latest](https://github.com/josephspurrier/goversioninfo/cmd/goversioninfo@latest)
-=======
   go install github.com/josephspurrier/goversioninfo/cmd/goversioninfo@latest
->>>>>>> Stashed changes
   ```
 
 ### Компиляция
@@ -71,8 +64,5 @@ go build -ldflags="-s -w -H=windowsgui -X main.Version=v1.0.0" -o OnecCleaner.ex
 
 ## Лицензия
 
-<<<<<<< Updated upstream
-Проект распространяется под лицензией [MIT](LICENSE) — © 2026 ООО «Интерфейс».
-=======
 Проект распространяется под лицензией [MIT](LICENSE) © 2026 ООО «Интерфейс».
->>>>>>> Stashed changes
+
